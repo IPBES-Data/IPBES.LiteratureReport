@@ -1,7 +1,7 @@
 {
   "format": "zotero-fix-proposals-index",
   "version": 1,
-  "created": "2026-12-10T00:38:14Z",
+  "created": "2026-12-14T13:27:28Z",
   "groups": [
     {
       "group_id": 2333070,
@@ -13,55 +13,55 @@
       "group_id": 2333011,
       "name": "AMA",
       "file": "IPBES_AMA_2333011.json",
-      "created": "2026-11-24T00:25:13Z"
+      "created": "2026-12-14T13:20:53Z"
     },
     {
       "group_id": 2333075,
       "name": "APA",
       "file": "IPBES_APA_2333075.json",
-      "created": "2026-11-24T12:20:50Z"
+      "created": "2026-12-14T13:21:03Z"
     },
     {
       "group_id": 5081872,
       "name": "BBA",
       "file": "IPBES_BBA_5081872.json",
-      "created": "2026-11-18T12:19:48Z"
+      "created": "2026-12-14T13:21:08Z"
     },
     {
       "group_id": 2345951,
       "name": "ECA",
       "file": "IPBES_ECA_2345951.json",
-      "created": "2026-11-25T12:33:16Z"
+      "created": "2026-12-14T13:21:22Z"
     },
     {
       "group_id": 2333077,
       "name": "GA1",
       "file": "IPBES_GA1_2333077.json",
-      "created": "2026-11-23T00:34:41Z"
+      "created": "2026-12-14T13:21:47Z"
     },
     {
       "group_id": 2352922,
       "name": "IAS",
       "file": "IPBES_IAS_2352922.json",
-      "created": "2026-11-18T12:20:46Z"
+      "created": "2026-12-14T13:22:07Z"
     },
     {
       "group_id": 2344322,
       "name": "ILK",
       "file": "IPBES_ILK_2344322.json",
-      "created": "2026-12-10T00:37:43Z"
+      "created": "2026-12-14T13:22:43Z"
     },
     {
       "group_id": 2333076,
       "name": "LDR",
       "file": "IPBES_LDR_2333076.json",
-      "created": "2026-11-18T12:21:34Z"
+      "created": "2026-12-14T13:22:56Z"
     },
     {
       "group_id": 4596166,
       "name": "NXS",
       "file": "IPBES_NXS_4596166.json",
-      "created": "2026-11-18T12:22:01Z"
+      "created": "2026-12-14T13:23:23Z"
     },
     {
       "group_id": 2499181,
@@ -73,31 +73,31 @@
       "group_id": 2333088,
       "name": "PPA",
       "file": "IPBES_PPA_2333088.json",
-      "created": "2026-11-18T12:22:16Z"
+      "created": "2026-12-14T13:23:33Z"
     },
     {
       "group_id": 2333079,
       "name": "SCM",
       "file": "IPBES_SCM_2333079.json",
-      "created": "2026-11-18T12:22:21Z"
+      "created": "2026-12-14T13:23:38Z"
     },
     {
       "group_id": 2344805,
       "name": "SUA",
       "file": "IPBES_SUA_2344805.json",
-      "created": "2026-11-20T00:28:14Z"
+      "created": "2026-12-14T13:23:54Z"
     },
     {
       "group_id": 4589462,
       "name": "TCA",
       "file": "IPBES_TCA_4589462.json",
-      "created": "2026-11-18T12:22:48Z"
+      "created": "2026-12-14T13:24:06Z"
     },
     {
       "group_id": 2345372,
       "name": "VA",
       "file": "IPBES_VA_2345372.json",
-      "created": "2026-11-20T12:25:57Z"
+      "created": "2026-12-14T13:24:17Z"
     },
     {
       "group_id": 2603670,
